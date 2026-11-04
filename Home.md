@@ -1,9 +1,9 @@
 # Hi, I'm Sundhar V 👋
-### Fresher Data Analyst | MBA (Business Analytics)
+### Fresher Data Analyst | MBA (HR and Business Analytics)
 
 📍 Puducherry, India
-📧 [your email]
-🔗 [LinkedIn link]
+📧 [sundharv02@gmail.com]
+🔗 [www.linkedin.com/in/sundhar-v-5953b73]
 
 ---
 
@@ -64,4 +64,4 @@ I turn raw data into clear business insights. I work with SQL, Python, Power BI 
 ---
 
 ## 📫 Let's Connect
-[LinkedIn] | [Email] | [Resume PDF]
+[www.linkedin.com/in/sundhar-v-5953b73] | [sundharv02@gmail.coml] | [Resume PDF]
